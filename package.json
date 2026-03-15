@@ -33,11 +33,11 @@
     "async-line-reader": "^1.0.0",
     "axios": "^1.7.2",
     "line-replace": "^2.0.1",
-    "semver": "^7.6.2"
+    "semver": "^7.7.4"
   },
   "devDependencies": {
     "@types/node": "^20.14.2",
-    "@types/semver": "^7.5.8",
+    "@types/semver": "^7.7.1",
     "@vercel/ncc": "^0.38.1",
     "eslint": "^8.56.0",
     "eslint-plugin-github": "^5.0.1",
